@@ -1,0 +1,62 @@
+results/
+
+/reproduce/scrna_seq/datasets/
+/reproduce/scrna_seq/scores/
+/reproduce/scrna_seq/resources/
+/reproduce/simulated/data/
+/reproduce/simulated/scores/
+
+# Large scientific inputs, serialized objects, and downloaded archives
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.feather
+*.parquet
+*.pkl
+*.pickle
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.part
+
+# System and editor files
+.DS_Store
+.idea/
+.vscode/
+*.af~lock~
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+build/
+dist/
+
+# Environments and local secrets
+.env
+.env.*
+!.env.example
+.envrc
+.venv/
+env/
+venv/
+
+# Tool caches and reports
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/

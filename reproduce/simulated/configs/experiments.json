@@ -1,0 +1,104 @@
+{
+  "base_parameters": {
+    "n_cells": 1000,
+    "n_genes": 1000,
+    "n_tfs": 100,
+    "target_libsize": 10000.0,
+    "library_log_sd": 0.50,
+    "ground_truth_active_inactive_prob": 0.1,
+    "up_probability": 0.8,
+    "random_seed": 42,
+    "tf_effect_factor": 1.0,
+    "prior_noise_percentage": 0.0,
+    "gene_propensity_sigma": 2.0,
+    "gamma_shape_parameter": 10.0,
+    "mask_probability": 0.5
+  },
+  "experiments": {
+    "gene_propensity": {
+      "parameter": "gene_propensity_sigma",
+      "values": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0
+      ],
+      "overrides": {},
+      "use_noisy_prior": false
+    },
+    "gamma_shape": {
+      "parameter": "gamma_shape_parameter",
+      "values": [
+        2.0,
+        6.0,
+        10.0,
+        14.0,
+        18.0
+      ],
+      "overrides": {},
+      "use_noisy_prior": false
+    },
+    "tf_effect": {
+      "parameter": "tf_effect_factor",
+      "values": [
+        0.1,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "overrides": {},
+      "use_noisy_prior": false
+    },
+    "library_size": {
+      "parameter": "target_libsize",
+      "values": [
+        100.0,
+        1000.0,
+        10000.0,
+        100000.0,
+        1000000.0
+      ],
+      "overrides": {},
+      "use_noisy_prior": false
+    },
+    "library_log_sd": {
+      "parameter": "library_log_sd",
+      "values": [
+        0.30,
+        0.40,
+        0.50,
+        0.60,
+        0.70
+      ],
+      "overrides": {},
+      "use_noisy_prior": false
+    },
+    "mask_probability": {
+      "parameter": "mask_probability",
+      "values": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        0.95
+      ],
+      "overrides": {},
+      "use_noisy_prior": false
+    },
+    "prior_noise": {
+      "parameter": "prior_noise_percentage",
+      "values": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0
+      ],
+      "overrides": {},
+      "use_noisy_prior": true
+    }
+  }
+}
